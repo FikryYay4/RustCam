@@ -1,0 +1,11 @@
+[package]
+name = "rust-core"
+version = "0.1.0"
+edition = "2021"
+description = "Inti pemrosesan gambar Rust untuk aplikasi kamera Android: LUT .cube, koreksi lensa, chromatic aberration, sharpening"
+
+[lib]
+name = "rust_core"
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
