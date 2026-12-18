@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="Logo kepiting RustCam" width="200">
+</p>
+
 # RustCam
 
 [![Latest release](https://img.shields.io/github/v/release/FikryYay4/RustCam?label=Latest&color=orange)](https://github.com/FikryYay4/RustCam/releases/latest)
